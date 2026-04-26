@@ -41,13 +41,13 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 <img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-- 🔭 **Full Stack Developer** with **2+ years** of hands-on industry experience
+- 🔭 **Full Stack Developer** with **1.5+ years** of hands-on industry experience
 - 💼 Delivered **production-grade** client projects from concept to deployment
 - 🌱 Passionate about clean code, scalable architecture & pixel-perfect UIs
 - ⚡ Love transforming complex problems into elegant, simple solutions
 - 🎯 Goal: Contributing to projects that make a real-world impact
-- 💬 Ask me about **React, Node.js, PHP, Laravel, REST APIs, Databases**
-- 📫 Reach me at: **[brijmandaliya@gmail.com](mailto:brijmandaliya@gmail.com)**
+- 💬 Ask me about **Vue JS, Node.js, PHP, Laravel, REST APIs, Databases**
+- 📫 Reach me at: **[brijsoni7@gmail.com](mailto:brijsoni7@gmail.com)**
 
 <br clear="both"/>
 
@@ -59,7 +59,7 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 ### 🎨 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,sass" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,tailwind,bootstrap,sass" />
 </p>
 
 ### ⚙️ Backend
@@ -74,7 +74,7 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 ### 🧰 Tools & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux,figma,nginx" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux,nginx" />
 </p>
 
 </div>
@@ -89,7 +89,7 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 <a href="https://github.com/brij-mandaliya">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=brij-mandaliya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9&ring_color=6C63FF&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
   &nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brij-mandaliya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brij-mandaliya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9&langs_count=10" alt="Top Languages"/>
 </a>
 
 <br/><br/>
@@ -124,11 +124,11 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 | 🎯 Area | 💡 Expertise |
 |---------|-------------|
-| **Frontend** | React.js, Next.js, Redux, Responsive Design, UI/UX Implementation |
+| **Frontend** | Vue.js, Nuxt.js, Responsive Design |
 | **Backend** | Node.js, Express.js, PHP, Laravel, RESTful APIs, Authentication |
 | **Database** | MongoDB, MySQL, PostgreSQL, Redis, Database Design & Optimization |
-| **DevOps** | Docker, CI/CD, AWS, Nginx, Server Deployment & Management |
-| **Practices** | Agile/Scrum, Git Flow, Code Review, TDD, Clean Architecture |
+| **DevOps** | Docker, AWS, Nginx |
+| **Practices** | Git Flow, Code Review, Clean Architecture |
 | **Soft Skills** | Client Communication, Team Collaboration, Problem Solving |
 
 </div>
@@ -152,23 +152,19 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 ## 🌐 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/brij-mandaliya" target="_blank">
+  <a href="https://linkedin.com/in/brij-mandaliya-801659180" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="mailto:brijmandaliya@gmail.com">
+  <a href="mailto:brijsoni7@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   &nbsp;
-  <a href="https://twitter.com/brij_mandaliya" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/brij_mandaliya" target="_blank">
+  <a href="https://instagram.com/brij_mandaliya_09" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   &nbsp;
-  <a href="https://brij-mandaliya.dev" target="_blank">
+  <a href="https://brij-mandaliya.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </div>
@@ -207,7 +203,5 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 <br/>
 
 **⭐ If you find my work interesting, consider giving a star!**
-
-<img src="https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge" alt="Made with Love"/>
 
 </div>
