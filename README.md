@@ -5,7 +5,8 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%91%8B+Hey+there!+I'm+Brij+Mandaliya;Full+Stack+Developer+%7C+Problem+Solver+%7C+Tech+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%91%8B+Hey+there!+I'm+Brij+Mandaliya)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Full+Stack+Developer+%7C+Problem+Solver)](https://git.io/typing-svg)
 
 <!-- Profile Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Brij%20Mandaliya&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building%20Digital%20Experiences%20That%20Matter&descSize=16&descAlignY=52" width="100%"/>
@@ -35,8 +36,6 @@ role: Full Stack Developer
 experience: 2+ Years (Hands-on Client Projects)
 location: India 🇮🇳
 currently_working_on: Building scalable web applications
-learning: Cloud Architecture & DevOps
-fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 ```
 
 <img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
@@ -59,7 +58,7 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 ### 🎨 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,tailwind,bootstrap,sass" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vuejs,nuxt,tailwind,bootstrap,sass" />
 </p>
 
 ### ⚙️ Backend
@@ -74,7 +73,7 @@ fun_fact: I debug with coffee ☕ and fix bugs with determination 💪
 
 ### 🧰 Tools & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux,nginx" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux,nginx,zapier" />
 </p>
 
 </div>
